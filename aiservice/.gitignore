@@ -1,0 +1,30 @@
+# python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# virtual environments
+venv/
+.venv/
+env/
+
+# build/distribution
+build/
+dist/
+*.egg-info/
+
+# model artifacts and large binaries
+*.pkl
+*.joblib
+
+# environment
+.env
+.env.*
+
+# logs
+*.log
+
+# editor/system
+.vscode/
+.DS_Store
+Thumbs.db
